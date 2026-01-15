@@ -1,0 +1,17 @@
+<main class="scene">
+  <header class="intro">
+    <p class="eyebrow">Kata 13</p>
+    <h1>Framework Literacy</h1>
+    <p class="lead">
+      Each node is a component with its own provider, styles, and inputs.
+    </p>
+  </header>
+
+  <section class="tree">
+    <app-branch
+      *ngFor="let branch of branches"
+      [name]="branch.name"
+      [leaves]="branch.leaves"
+    ></app-branch>
+  </section>
+</main>
