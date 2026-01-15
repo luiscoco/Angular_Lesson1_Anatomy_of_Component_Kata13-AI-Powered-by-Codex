@@ -2,6 +2,26 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.0.
 
+## Kata13 Prompt
+
+```
+Kata 13 — Explain Through Code
+Task:
+Create a minimal Angular app that demonstrates:
+•	Component identity
+•	Encapsulation
+•	Explicit dependencies
+•	Tree composition
+Constraints:
+•	No comments longer than one sentence
+•	Let structure explain the framework
+Deliverable:
+•	One small app
+•	One paragraph summary
+Outcome:
+You move from Angular user → Angular reasoner.
+```
+
 ## Development server
 
 To start a local development server, run:
